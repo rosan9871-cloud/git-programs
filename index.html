@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wild Photography — Studio Shodwe</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════
+       HEADER
+  ═══════════════════════════════════════ -->
+  <header class="header" role="banner">
+    <div class="header__logo">
+      <!-- Camera SVG icon matching the PDF branding -->
+      <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+        <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+        <circle cx="12" cy="13" r="4"/>
+      </svg>
+      <span class="logo-name">Wild Photography</span>
+      <span class="logo-studio">Studio Shodwe</span>
+    </div>
+    <nav class="header__nav" role="navigation" aria-label="Main navigation">
+      <a href="#" class="nav-link">Gallery</a>
+      <a href="#" class="nav-link">Species</a>
+      <a href="#" class="nav-link">About</a>
+    </nav>
+  </header>
+
+  <!-- ═══════════════════════════════════════
+       SLIDESHOW
+  ═══════════════════════════════════════ -->
+  <main class="slideshow" id="slideshow" aria-label="Wildlife photography showcase" role="main">
+
+    <!-- Decorative floral SVG — top-left corner (appears on every slide) -->
+    <div class="deco deco--tl" aria-hidden="true">
+      <svg viewBox="0 0 140 140" fill="none" stroke="currentColor" stroke-width="1.2">
+        <g transform="translate(70,70)">
+          <ellipse rx="55" ry="18" transform="rotate(0)"/>
+          <ellipse rx="55" ry="18" transform="rotate(30)"/>
+          <ellipse rx="55" ry="18" transform="rotate(60)"/>
+          <ellipse rx="55" ry="18" transform="rotate(90)"/>
+          <ellipse rx="55" ry="18" transform="rotate(120)"/>
+          <ellipse rx="55" ry="18" transform="rotate(150)"/>
+        </g>
+      </svg>
+    </div>
+    <!-- Decorative floral SVG — bottom-right corner -->
+    <div class="deco deco--br" aria-hidden="true">
+      <svg viewBox="0 0 140 140" fill="none" stroke="currentColor" stroke-width="1.2">
+        <g transform="translate(70,70)">
+          <ellipse rx="55" ry="18" transform="rotate(0)"/>
+          <ellipse rx="55" ry="18" transform="rotate(30)"/>
+          <ellipse rx="55" ry="18" transform="rotate(60)"/>
+          <ellipse rx="55" ry="18" transform="rotate(90)"/>
+          <ellipse rx="55" ry="18" transform="rotate(120)"/>
+          <ellipse rx="55" ry="18" transform="rotate(150)"/>
+        </g>
+      </svg>
+    </div>
+
+    <!-- ── SLIDE 1 · LION ── -->
+    <article class="slide slide--active" data-index="0" data-theme="lion" role="region" aria-label="Slide 1 of 5: Lion">
+      <div class="slide__content">
+        <div class="slide__content-inner">
+          <p class="slide__counter" aria-hidden="true">01 <span>/ 04</span></p>
+          <p class="slide__tagline">Wild, Untamed, Magnificent</p>
+          <h1 class="slide__name">The King of<br>the Savannah</h1>
+          <p class="slide__scientific"><em>Panthera leo</em></p>
+          <ul class="slide__facts" aria-label="Animal facts">
+            <li><span class="fact-label">Habitat</span> African savannahs & open woodlands</li>
+            <li><span class="fact-label">Behavior</span> Social prides, apex predator</li>
+            <li><span class="fact-label">Photography</span> Captured at sunset for warm lighting and dramatic shadows</li>
+          </ul>
+          <a href="https://en.wikipedia.org/wiki/Lion" target="_blank" rel="noopener noreferrer" class="btn-learn" aria-label="Learn more about lions">
+            Explore Species <span class="btn-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+      <div class="slide__image" role="img" aria-label="Majestic lion standing on a rock at sunset in the African savannah">
+        <div class="slide__image-bg" style="background-image:url('https://images.unsplash.com/photo-1546182990-dffeafbe841d?w=1400&q=85&auto=format&fit=crop');"></div>
+        <div class="slide__image-gradient" aria-hidden="true"></div>
+      </div>
+    </article>
+
+    <!-- ── SLIDE 2 · BENGAL TIGER ── -->
+    <article class="slide" data-index="1" data-theme="tiger" role="region" aria-label="Slide 2 of 5: Bengal Tiger" aria-hidden="true">
+      <div class="slide__content">
+        <div class="slide__content-inner">
+          <p class="slide__counter" aria-hidden="true">02 <span>/ 04</span></p>
+          <p class="slide__tagline">Eyes of the Wild, Soul of the Forest</p>
+          <h1 class="slide__name">Bengal Tiger:<br>The Silent Stalker</h1>
+          <p class="slide__scientific"><em>Panthera tigris tigris</em></p>
+          <ul class="slide__facts" aria-label="Animal facts">
+            <li><span class="fact-label">Habitat</span> Tropical &amp; subtropical forests of India and Bangladesh</li>
+            <li><span class="fact-label">Behavior</span> Solitary hunter with nocturnal tendencies</li>
+            <li><span class="fact-label">Photography</span> Telephoto lens used to capture intimate details without disturbance</li>
+          </ul>
+          <a href="https://en.wikipedia.org/wiki/Bengal_tiger" target="_blank" rel="noopener noreferrer" class="btn-learn" aria-label="Learn more about Bengal tigers">
+            Explore Species <span class="btn-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+      <div class="slide__image" role="img" aria-label="Graceful Bengal tiger emerging from dense jungle foliage">
+        <div class="slide__image-bg" style="background-image:url('https://images.unsplash.com/photo-1561731216-c3a4d99437d5?w=1400&q=85&auto=format&fit=crop');"></div>
+        <div class="slide__image-gradient" aria-hidden="true"></div>
+      </div>
+    </article>
+
+    <!-- ── SLIDE 3 · BALD EAGLE ── -->
+    <article class="slide" data-index="2" data-theme="eagle" role="region" aria-label="Slide 3 of 5: Bald Eagle" aria-hidden="true">
+      <div class="slide__content">
+        <div class="slide__content-inner">
+          <p class="slide__counter" aria-hidden="true">03 <span>/ 04</span></p>
+          <p class="slide__tagline">Freedom, Power &amp; Grace in the Open Sky</p>
+          <h1 class="slide__name">Bald Eagle:<br>Symbol of Strength</h1>
+          <p class="slide__scientific"><em>Haliaeetus leucocephalus</em></p>
+          <ul class="slide__facts" aria-label="Animal facts">
+            <li><span class="fact-label">Habitat</span> North American forests near lakes, rivers &amp; coasts</li>
+            <li><span class="fact-label">Behavior</span> Powerful predator with exceptional eyesight — 4× sharper than humans</li>
+            <li><span class="fact-label">Photography</span> Fast shutter speed required to freeze motion in flight</li>
+          </ul>
+          <a href="https://cdn.britannica.com/92/152292-050-EAF28A45/Bald-eagle.jpg" target="_blank" rel="noopener noreferrer" class="btn-learn" aria-label="Learn more about bald eagles">
+            Explore Species <span class="btn-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+      <div class="slide__image" role="img" aria-label="Majestic bald eagle soaring with wings fully spread against a blue sky">
+        <div class="slide__image-bg" style="background-image:url('https://images.unsplash.com/photo-1611689342806-0863700ce1e4?w=1400&q=85&auto=format&fit=crop');"></div>
+        <div class="slide__image-gradient" aria-hidden="true"></div>
+      </div>
+    </article>
+
+    <!-- ── SLIDE 4 · RED FOX ── -->
+    <article class="slide" data-index="3" data-theme="fox" role="region" aria-label="Slide 4 of 5: Red Fox" aria-hidden="true">
+      <div class="slide__content">
+        <div class="slide__content-inner">
+          <p class="slide__counter" aria-hidden="true">04 <span>/ 04</span></p>
+          <p class="slide__tagline">Warmth, Curiosity &amp; Wild Grace</p>
+          <h1 class="slide__name">Red Fox:<br>Adaptable Survivor</h1>
+          <p class="slide__scientific"><em>Vulpes vulpes</em></p>
+          <ul class="slide__facts" aria-label="Animal facts">
+            <li><span class="fact-label">Habitat</span> Forests to urban edges — the world's most widespread wild carnivore</li>
+            <li><span class="fact-label">Behavior</span> Opportunistic, clever &amp; remarkably adaptable</li>
+            <li><span class="fact-label">Photography</span> Patience needed to capture natural behavior in soft daylight</li>
+          </ul>
+          <a href="https://en.wikipedia.org/wiki/Red_fox" target="_blank" rel="noopener noreferrer" class="btn-learn" aria-label="Learn more about red foxes">
+            Explore Species <span class="btn-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+      <div class="slide__image" role="img" aria-label="Playful red fox sitting in a golden meadow of wildflowers">
+        <div class="slide__image-bg" style="background-image:url('https://images.unsplash.com/photo-1474511320723-9a56873867b5?w=1400&q=85&auto=format&fit=crop');"></div>
+        <div class="slide__image-gradient" aria-hidden="true"></div>
+      </div>
+    </article>
+
+    <!-- ── SLIDE 5 · THANK YOU ── -->
+    <article class="slide slide--outro" data-index="4" role="region" aria-label="Slide 5 of 5: Thank You" aria-hidden="true">
+      <div class="outro__bg" aria-hidden="true">
+        <div class="outro__bg-img" style="background-image:url('https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=1600&q=85&auto=format&fit=crop');"></div>
+        <div class="outro__bg-overlay"></div>
+      </div>
+      <div class="outro__content">
+        <p class="outro__eyebrow" aria-hidden="true">Studio Shodwe</p>
+        <h2 class="outro__heading">Thank You</h2>
+        <p class="outro__sub">for exploring the wild</p>
+        <div class="outro__divider" aria-hidden="true"></div>
+        <p class="outro__credit">Presented by <strong>Roshan Sah</strong></p>
+        <p class="outro__url">www.studioshod​we.com</p>
+        <button class="btn-restart" id="btnRestart" aria-label="Restart gallery from the beginning">
+          ↺ &nbsp;Start Again
+        </button>
+      </div>
+    </article>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════
+       CONTROLS
+  ═══════════════════════════════════════ -->
+  <div class="controls" role="group" aria-label="Slideshow controls">
+    <button class="ctrl-btn" id="btnPrev" aria-label="Previous slide">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+    </button>
+
+    <div class="dots" role="tablist" aria-label="Slide indicators">
+      <button class="dot dot--active" role="tab" aria-selected="true"  aria-label="Slide 1: Lion"        data-slide="0"></button>
+      <button class="dot"            role="tab" aria-selected="false" aria-label="Slide 2: Bengal Tiger" data-slide="1"></button>
+      <button class="dot"            role="tab" aria-selected="false" aria-label="Slide 3: Bald Eagle"   data-slide="2"></button>
+      <button class="dot"            role="tab" aria-selected="false" aria-label="Slide 4: Red Fox"      data-slide="3"></button>
+      <button class="dot dot--outro" role="tab" aria-selected="false" aria-label="Slide 5: Thank You"   data-slide="4"></button>
+    </div>
+
+    <button class="ctrl-btn" id="btnNext" aria-label="Next slide">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+    </button>
+  </div>
+
+  <!-- Progress bar -->
+  <div class="progress-bar" aria-hidden="true">
+    <div class="progress-bar__fill" id="progressFill"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
